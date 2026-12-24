@@ -2,6 +2,14 @@
 
 Full-stack MT2 practical project built with React (Vite), Node.js, Express, MongoDB and Mongoose.
 
+
+## 🌐 Live Demo
+
+The Campus Event Registration System is deployed and accessible online.
+
+**Live Website:** https://campus-event-frontend-8h4j.onrender.com/
+
+
 ## Features
 - Dashboard with event and registration totals
 - Add, list, search and delete events
